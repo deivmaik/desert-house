@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desert House — 24° N</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100dvh;background:#171512;color:#f5efdf;font:14px 'Helvetica Neue',Arial,sans-serif;display:flex;flex-direction:column;overflow:hidden;font-weight:350}
+main{flex:1;position:relative;min-height:0}canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}canvas:active{cursor:grabbing}
+header,aside{position:absolute;pointer-events:none;display:flex;align-items:center;justify-content:space-between;left:0;right:0;padding:24px 3.2vw}
+header{top:0;padding-bottom:55px;background:linear-gradient(#1b130e44,transparent);text-shadow:0 1px 9px #24170d55}
+h1{font:normal clamp(27px,2.4vw,47px) 'Times New Roman',serif;letter-spacing:-.04em;margin:0}
+small,aside,output{font:normal 11px 'Helvetica Neue',Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+aside{bottom:0;padding-bottom:16px;background:linear-gradient(transparent,#170e0987);font-size:10px;letter-spacing:.1em;color:#fff9ed}
+footer{display:flex;align-items:center;padding:26px 3.2vw;gap:2.8vw}
+nav{display:flex;align-items:center;gap:1.35vw}
+button{color:#c1b6a8;background:none;border:0;border-bottom:1px solid transparent;cursor:pointer;padding:9px 0;font:inherit;white-space:nowrap;transition:.24s}
+button:hover,button[aria-pressed=true]{color:white;border-color:#dfa970}
+button:focus-visible,input:focus-visible{outline:1px solid #e8ba86;outline-offset:4px}
+section{flex:1;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;color:#b8ad9d;font-size:12px;font-variant-numeric:tabular-nums}
+output{color:#ffdaa4;text-align:center;letter-spacing:.07em;font-size:13px;white-space:nowrap}
+section span:last-of-type{text-align:right}
+input{cursor:ew-resize;grid-column:1/4;appearance:none;width:100%;margin:2px 0 -7px;height:26px;background:linear-gradient(to right,#dbab77 var(--pct),#645c51 var(--pct)) center /100% 1px no-repeat}
+input::-webkit-slider-thumb{appearance:none;background:#ffdda9;width:11px;height:11px;border-radius:50%}
+input::-moz-range-thumb{background:#ffdda9;width:11px;height:11px;border:0;border-radius:50%}
+svg{width:19px;height:19px;vertical-align:middle;stroke:#e6b684;stroke-width:1.35;fill:none;margin-right:8px}
+#veil{position:absolute;inset:0;display:grid;place-items:center;background:#171512;pointer-events:none;transition:opacity .32s;letter-spacing:.1em}
+@media(max-width:1150px){footer{flex-wrap:wrap;justify-content:space-between;gap:10px;padding-block:14px}section{flex:100%;order:-1}nav{gap:3vw}body{font-size:13px}}
+@media(max-width:585px){nav{gap:1.2vw}footer nav:first-child{font-size:11.5px;flex-wrap:wrap;gap:0 6px}nav{width:100%;justify-content:space-around}footer{gap:3px}aside span:first-child{display:none}header{padding-top:15px}small,aside{font-size:9px}aside{padding-bottom:8px}button{padding:7px 0}}
+</style>
+<main><canvas aria-label="Desert House three-dimensional solar study"></canvas>
+<header><h1>Desert House</h1><small>Study 02 &nbsp; / &nbsp; 24° N</small></header>
+<aside><span>Drag to orbit · Scroll to zoom · Shift + drag to pan · Double-click to focus</span><span id="az"></span></aside>
+<div id="veil">Desert House</div></main>
+<footer><nav aria-label="Viewpoints"><button data-v="0">Outside</button><button data-v="3">Entry</button><button data-v="4">Roof off</button><button data-v="5">Section</button><button data-v="1">Courtyard</button><button data-v="2">Living room</button></nav>
+<section><span id="rise"></span><output id="time" for="slider"></output><span id="set"></span><input id="slider" type="range" aria-label="Local solar time"></section>
+<nav aria-label="Light studies"><button data-v="2" data-t="12"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/></svg>Midday circle</button><button data-v="1" data-t="18.62"><svg viewBox="0 0 24 24"><path d="M1 17h22M5 17a7 7 0 1 1 14 0M12 2v5M3 6l3 3m15-3-3 3"/></svg>Sunset blade</button></nav></footer>
+<script>/* LICENSE */
+const P=SURVEY_DATA, glb="GLB_BYTES";
+BUNDLED_JS
+</script></html>

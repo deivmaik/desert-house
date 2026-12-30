@@ -19,3 +19,14 @@
 !/work/tour.js
 !/work/validate.cjs
 !/work/world.glsl
+!/work/study/
+/work/study/*
+!/work/study/README.md
+!/work/study/*.py
+!/work/study/*.glsl
+!/work/study/page.html
+!/work/study/tour.js
+!/work/study/*.cjs
+!/work/study/rebuild.sh
+/work/study/rotate.cjs
+/work/study/sheets.py

@@ -1,5 +1,13 @@
 # Desert House
 
+## Study 02 · Model review
+
+[Interactive model](outputs/Desert%20House%20-%20Study.html) · [GLB](outputs/Desert%20House%20-%20Study.glb) · [Seven architectural sheets](outputs/Desert%20House%20-%20Drawing%20Set.pdf) · [Source and Git export procedure](work/study/README.md)
+
+Use **Roof off** and **Section** to inspect the new geometry. The photographs below belong to the first study. Photography for the revised form is deferred until the model is approved.
+
+## Study 01 · Original release
+
 [Interactive viewer](outputs/Desert%20House.html) · [3D model](outputs/Desert%20House.glb) · [Floor plan](outputs/Desert%20House%20-%20Plan.png) · [Scripts and checks](outputs/Desert%20House%20-%20Scripts%20and%20checks.zip)
 
 ![Desert House at sunset](outputs/Desert%20House%20-%20Outside.png)
