@@ -18,4 +18,4 @@ Run rebuild.sh from the repository with Blender 5.3, a Python interpreter with R
 
 ## Publishing from a commit
 
-Run python3 work/study/manifest.py HEAD from the project root. This stages three byte-identical Git blobs under work/study/snapshot with Grid-compatible names and records their original paths, commit ID and SHA-256 digests. It verifies the HTML embeds exactly the exported GLB. The script does not publish. Use the staged files for a future approved upload and check Grid's returned file hashes against the manifest. Grid's separately generated README, project cover and native camera controls are outside this mapping.
+Run python3 work/study/manifest.py HEAD from the project root. This stages four byte-identical Git blobs, including the viewer screenshot, under work/study/snapshot with Grid-compatible names and records their original paths, commit ID and SHA-256 digests. It verifies the HTML embeds exactly the exported GLB. The script does not publish. Use the staged files for publication and check Grid's returned file hashes against the manifest. Grid's separately generated README and native camera controls are outside this mapping.

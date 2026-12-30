@@ -5,7 +5,8 @@ os.chdir(Path(__file__).resolve().parents[2])
 def git(*a):
  return subprocess.check_output(['git',*a])
 rev=git('rev-parse',sys.argv[1] if len(sys.argv)>1 else 'HEAD').decode().strip()
-inputs={'index.html':'outputs/Desert House - Study.html',
+inputs={'cover.png':'outputs/Desert House - Study.png',
+        'index.html':'outputs/Desert House - Study.html',
         'desert-house.glb':'outputs/Desert House - Study.glb',
         'desert-house-drawings.pdf':'outputs/Desert House - Drawing Set.pdf'}
 records=[]

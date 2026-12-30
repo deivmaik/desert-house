@@ -6,11 +6,17 @@
 
 Use **Roof off** and **Section** to inspect the new geometry. The photographs below belong to the first study. Photography for the revised form is deferred until the model is approved.
 
-## Study 01 · Original release
+[![Study 02 in the interactive viewer](outputs/Desert%20House%20-%20Study.png)](outputs/Desert%20House%20-%20Study.html)
+
+<details>
+<summary>Study 01 · Original release and photography</summary>
+
 
 [Interactive viewer](outputs/Desert%20House.html) · [3D model](outputs/Desert%20House.glb) · [Floor plan](outputs/Desert%20House%20-%20Plan.png) · [Scripts and checks](outputs/Desert%20House%20-%20Scripts%20and%20checks.zip)
 
 ![Desert House at sunset](outputs/Desert%20House%20-%20Outside.png)
+
+</details>
 
 ## A house measured by the sun
 
