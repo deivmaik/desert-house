@@ -1,0 +1,2 @@
+outputs/*.html -diff linguist-generated=true
+work/plate.svg -diff linguist-generated=true
