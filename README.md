@@ -1,12 +1,12 @@
 # Desert House
 
-## Study 02 · Model review
+## Study 02 · Desert House at sunset
 
 [Interactive model](outputs/Desert%20House%20-%20Study.html) · [GLB](outputs/Desert%20House%20-%20Study.glb) · [Seven architectural sheets](outputs/Desert%20House%20-%20Drawing%20Set.pdf) · [Source and Git export procedure](work/study/README.md)
 
-Use **Roof off** and **Section** to inspect the new geometry. The photographs below belong to the first study. Photography for the revised form is deferred until the model is approved.
+Use **Roof off** and **Section** to inspect the new geometry. The [exterior render](outputs/Desert%20House%20-%20Study.png) shows the revised entrance at 18:18 local solar time. The original photographs are archived under Study 01.
 
-[![Study 02 in the interactive viewer](outputs/Desert%20House%20-%20Study.png)](outputs/Desert%20House%20-%20Study.html)
+[![Study 02 with the windward fins and entrance at sunset](outputs/Desert%20House%20-%20Study.png)](outputs/Desert%20House%20-%20Study.png)
 
 <details>
 <summary>Study 01 · Original release and photography</summary>
